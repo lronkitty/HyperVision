@@ -14,6 +14,8 @@ https://arxiv.org/abs/2605.17286
 
 and **Hyperspectral Images Reader with multiple dataset support.**
 
+> **Looking for the dataset readers?** The new [HSI Reader](https://github.com/lronkitty/hsi-reader) project is a collection of readers for ground-based hyperspectral datasets. It retains V1 support and adds 28 datasets; we recommend starting there for standalone dataset reading.
+
 **Code:** [https://github.com/lronkitty/HyperVision](https://github.com/lronkitty/HyperVision)
 
 [![BMVC 2026](https://img.shields.io/badge/BMVC-2026-blue.svg)](https://bmvc2026.bmva.org/)
@@ -144,7 +146,7 @@ Below is a summary of the 26 ground-based hyperspectral datasets (31 subset entr
 | **HSI Drive v2.0**       | `hsidrive20`          |   25   | 600–975 nm |   752   |      `.npy`      | NumPy loader (requires corresponding pseudocolor`.png` file)             |
 | **HSI Road**             | `hsiroad`             |   25   | 600–960 nm |   380   |      `.tif`      | TIF image loader                                                           |
 | **HSODBIT v2**           | `hsodbitv2`           |   200   | 400–1000 nm |   500   |      `.mat`      | HDF5 H5PY loader (requires corresponding color`.jpg` file)               |
-| **HSSOD**                | `hs_sod`              |   81   | 380–720 nm |    60    |      `.h5`      | HDF5 H5PY loader (requires corresponding color`.jpg` file)               |
+| **HSSOD**                | `hs_sod`              |   81   | 380–780 nm |    60    |      `.h5`      | HDF5 H5PY loader (requires corresponding color`.jpg` file)               |
 | **HyKo v2-NIR**          | `hykov2nir`           |   25   | 600–975 nm |    78    |      `.mat`      | Mat loader                                                                 |
 | **HyKo v2-VIS**          | `hykov2vis`           |   16   | 470–630 nm |   163   |      `.mat`      | Mat loader                                                                 |
 | **HyperBlood**           | `hyperblood`          |   128   | 377–1046 nm |    14    |      `.mat`      | Custom Mat loader                                                          |
@@ -160,6 +162,8 @@ Below is a summary of the 26 ground-based hyperspectral datasets (31 subset entr
 | **UM-RI 2015**           | `umri2015`            |   33   | 400–720 nm |    33    |      `.mat`      | Mat loader                                                                 |
 | **Virginia Tech Tree**   | `virginia_tech_tree`  |   420   | 400–1000 nm |    51    |      `.hdr`      | ENVI header (requires corresponding raw binary data file)                  |
 | **Apple Fire Blight**    | `vnihdhiatlimafb`     |   204   | 400–1000 nm |   420   |      `.hdr`      | ENVI header (requires corresponding raw binary data file)                  |
+
+> **Wavelength and decoding notes:** HSSOD contains 81 bands over 380–780 nm at 5 nm spacing. The HOT-2024 RedNIR loader decodes its 4×4 PNG mosaic and returns 15 channels; its listed 600–850 nm centers are nominal estimates. The output channel count alone does not establish whether a channel is all zero.
 
 ---
 
