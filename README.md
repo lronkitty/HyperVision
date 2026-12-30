@@ -159,24 +159,14 @@ Below is a summary of the 26 ground-based hyperspectral datasets (31 subset entr
 
 If you find our work or this project helpful, please consider citing our paper:
 
-<!-- ```bibtex
+```bibtex
 @inproceedings{fu2026hypervision,
   title     = {{HyperVision: A Channel-Adaptive Ground-Based Hyperspectral Vision Pre-trained Backbone}},
   author    = {Fu, Guanyiman and Li, Jingtao and Cheng, Zihang and Li, Zhuanfeng and Chen, Diqi and Xu, Yan and Liu, Xiangyu and Xiong, Fengchao and Lu, Jianfeng and Chen, Chengrong and Zhou, Jun},
-  booktitle = {Proc. British Mach. Vis. Conf. (BMVC)},
-  year      = {2026}
-}
-``` -->
-
-```bibtex
-@misc{fu2026hypervisionarxiv,
-  title         = {{HyperVision: A Channel-Adaptive Ground-Based Hyperspectral Vision Pre-trained Backbone}}, 
-  author        = {Guanyiman Fu and Jingtao Li and Zihang Cheng and Zhuanfeng Li and Diqi Chen and Yan Xu and Xiangyu Liu and Fengchao Xiong and Jianfeng Lu and Chengrong Chen and Jun Zhou},
-  year          = {2026},
-  eprint        = {2605.17286},
-  archivePrefix = {arXiv},
-  primaryClass  = {cs.CV},
-  url           = {https://arxiv.org/abs/2605.17286}
+  booktitle = {Proceedings of the 37th British Machine Vision Conference (BMVC)},
+  publisher = {BMVA Press},
+  year      = {2026},
+  url       = {https://www.bmva.org/bmvc/2026/proceedings/papers/paper_00329.html}
 }
 ```
 
