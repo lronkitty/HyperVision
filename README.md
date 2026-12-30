@@ -6,6 +6,7 @@ and **Hyperspectral Images Reader with multiple dataset support.**
 
 > **Looking for the dataset readers?** The new [HSI Reader](https://github.com/lronkitty/hsi-reader) project is a collection of readers for ground-based hyperspectral datasets. It retains V1 support and adds 28 datasets; we recommend starting there for standalone dataset reading.
 
+[![DOI](https://img.shields.io/badge/DOI-10.5244%2FC.40.76-blue)](https://doi.org/10.5244/C.40.76)
 [![BMVC 2026](https://img.shields.io/badge/BMVC-2026-blue.svg)](https://bmvc2026.bmva.org/)
 [![Paper Status](<https://img.shields.io/badge/Status-Accepted%20to%20BMVC%202026-success.svg>)](https://bmvc2026.bmva.org/)
 [![arXiv](https://img.shields.io/badge/arXiv-2605.17286-b31b1b.svg)](https://arxiv.org/abs/2605.17286)
@@ -166,7 +167,8 @@ If you find our work or this project helpful, please consider citing our paper:
   booktitle = {Proceedings of the 37th British Machine Vision Conference (BMVC)},
   publisher = {BMVA Press},
   year      = {2026},
-  url       = {https://www.bmva.org/bmvc/2026/proceedings/papers/paper_00329.html}
+  doi       = {10.5244/C.40.76},
+  url       = {https://doi.org/10.5244/C.40.76}
 }
 ```
 
